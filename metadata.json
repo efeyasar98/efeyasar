@@ -1,0 +1,6 @@
+{
+  "name": "Efe Yaşar — Mimari Portfolyo",
+  "description": "Mimar Efe Yaşar'ın avan ve uygulama projeleri, 3D görselleştirme ve uygulama detaylarını içeren etkileşimli PDF mimari portfolyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
